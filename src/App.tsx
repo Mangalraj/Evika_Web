@@ -1,4 +1,3 @@
-
 import { Toaster } from "@/components/ui/toaster";
 import { Toaster as Sonner } from "@/components/ui/sonner";
 import { TooltipProvider } from "@/components/ui/tooltip";
@@ -9,6 +8,9 @@ import ScrollToTop from "@/components/ScrollToTop";
 
 import Home from "./pages/Home";
 import About from "./pages/About";
+import Blog from "./pages/Blog";
+import BlogArticle from "./pages/BlogArticle";
+import Careers from "./pages/Careers";
 
 import Products from "./pages/Products";
 import Services from "./pages/Services";
@@ -33,14 +35,12 @@ const App = () => (
           <Route path="/about" element={<About />} />
           <Route path="/products" element={<Products />} />
           <Route path="/services" element={<Services />} />
+          <Route path="/blog" element={<Blog />} />
+          <Route path="/blog/:slug" element={<BlogArticle />} />
+          <Route path="/careers" element={<Careers />} />
 
-          {/* Individual Product Details */}
-          <Route
-            path="/products/:slug"
-            element={<ProductDetailPage />}
-          />
+          <Route path="/products/:slug" element={<ProductDetailPage />} />
 
-          {/* VitaVerse Privacy Policy */}
           <Route
             path="/vitaverse-privacy-policy"
             element={<VitaVersePrivacyPolicy />}
@@ -48,7 +48,6 @@ const App = () => (
 
           <Route path="/contact" element={<Contact />} />
 
-          {/* Not Found */}
           <Route path="*" element={<NotFound />} />
         </Routes>
       </BrowserRouter>

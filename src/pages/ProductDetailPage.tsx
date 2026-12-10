@@ -34,7 +34,7 @@ import {
   Gauge, Workflow, Cloud, AlertTriangle, Settings, Award, Activity,
   Globe, FlaskConical, BookOpen, Download, Camera, Map, Home,
   Landmark, Laptop, BrainCircuit, Paintbrush, Loader2, PartyPopper,
-  FileDown,
+  FileDown, Building2, Eye, Glasses, Sparkles,
 } from "lucide-react";
 
 // Icon Mapper
@@ -43,6 +43,7 @@ const getLucideIcon = (iconName: string) => {
     ClipboardCheck, Gamepad, BarChart, ShieldCheck, Brain, Hand, Stethoscope, Users,
     RefreshCw, Gauge, Workflow, Cloud, AlertTriangle, Settings, Award, Activity, Globe,
     FlaskConical, BookOpen, Camera, Map, Home, Landmark, Laptop, BrainCircuit, Paintbrush,
+    Building2, Eye, Glasses, Sparkles,
   };
   return icons[iconName] || Check;
 };

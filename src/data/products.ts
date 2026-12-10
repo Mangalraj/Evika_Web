@@ -6,6 +6,7 @@ export interface Product {
   description: string;
   longDescription: string;
   image: string;
+  cardImage?: string;
   alt: string;
   features: { name: string; icon: string }[];
   demoVideoUrl?: string;
@@ -21,6 +22,7 @@ export const products: Product[] = [
     longDescription:
       "VitaVerse transforms physical therapy into an engaging, gamified experience. Our XR rehabilitation ecosystem is specifically designed for locomotory disabilities, offering personalized exercise plans, real-time feedback, and high-retention gameplay that makes healing fun and measurable.",
     image: "/vitaVerse-background.png",
+    cardImage: "/product-thumbnails/vitaverse.webp",
     alt: "Patient using Vita Verse XR rehabilitation system",
     demoVideoUrl: "https://www.youtube.com/embed/_gDz_bvnWl0",
     brochurePath: "/brochures/vitaverse.pdf", // place your PDF at public/brochures/vitaverse.pdf
@@ -32,6 +34,26 @@ export const products: Product[] = [
     ],
   },
   {
+    slug: "3d-archivistawalk",
+    title: "3D ArchiVistaWalk",
+    description:
+      "Visualize, explore and experience spaces before they are built. 3D ArchiVistaWalk combines high-fidelity architectural visualization with immersive VR building walkthroughs, helping clients understand apartment designs before construction.",
+    longDescription:
+      "3D ArchiVistaWalk brings architectural visualization and immersive virtual exploration together in one experience. We create high-fidelity 3D apartment models, detailed building elevations and realistic visual presentations that help clients understand a property's design, proportions and spaces before construction begins. Through an immersive VR walkthrough, clients can step inside the proposed building and explore its planned spaces from a first-person perspective. By bringing 3D visualization and VR exploration together, ArchiVistaWalk helps turn architectural plans into experiences people can see, understand and explore.",
+    image: "/Archivista_logo.png",
+    cardImage: "/product-thumbnails/archivistawalk.webp",
+    alt: "3D ArchiVistaWalk logo representing architectural visualization and immersive VR building walkthroughs",
+    demoVideoUrl:
+      "https://www.youtube.com/embed/x4D5PVaoqBA?si=ZVSYGbn__4Dyt9DG",
+    brochurePath: undefined, // Add the public PDF path when the ArchiVistaWalk brochure is available.
+    features: [
+      { name: "High-Fidelity 3D Architectural Models", icon: "Building2" },
+      { name: "Detailed Elevations & Realistic Renders", icon: "Eye" },
+      { name: "Immersive VR Building Walkthroughs", icon: "Glasses" },
+      { name: "Pre-Construction Space Exploration", icon: "Sparkles" },
+    ],
+  },
+  {
     slug: "immersa",
     title: "Immersa",
     description:
@@ -39,8 +61,10 @@ export const products: Product[] = [
     longDescription:
       "Immersa elevates your brand with Advanced Digital Advertising using cutting-edge Holographic Projection. We create attention-grabbing, 3D marketing experiences that stop customers in their tracks, offering a futuristic way to visualize products and tell your brand story.",
     image: "/immersafinalimage.png",
+    cardImage: "/product-thumbnails/immersa.webp",
     alt: "Holographic advertising display in a modern setting",
-    demoVideoUrl: "https://www.youtube.com/embed/sdGCGkuExes",
+    demoVideoUrl:
+      "https://www.youtube.com/embed/Bj_4MU047iU?si=aTFnUEPcImdQur2A",
     brochurePath: "/immersaBrochure.pdf",
     features: [
       { name: "Holographic 3D Projection", icon: "Monitor" },
@@ -57,6 +81,7 @@ export const products: Product[] = [
     longDescription:
       "IndicDrive XR is a dual-purpose Extended Reality driving simulator engineered specifically for the unique challenges of Indian road conditions. Whether you're a driving school, fleet operator, or a gamer craving hyper-realistic Indian street action, IndicDrive XR delivers. The training module draws on peer-reviewed research to replicate the unpredictable dynamics of Indian traffic — dense heterogeneous vehicles, sudden jaywalkers, waterlogged potholes, monsoon visibility drops, and wrong-side overtakes — giving learner drivers safe, repeatable exposure to high-risk scenarios before they ever touch a real road. The gaming module flips the script: same hyper-authentic environments, now tuned for adrenaline — open-world Indian cities, highway drag circuits, mountain ghat runs, and multiplayer traffic-weaving challenges. One platform. Two experiences. Zero compromise on realism.",
     image: "/indicdrive-xr-background.png",
+    cardImage: "/product-thumbnails/indicdrive-xr.webp",
     alt: "Driver immersed in IndicDrive XR simulator experiencing Indian road conditions",
     demoVideoUrl: "", // add your demo video URL here
     brochurePath: "/brochures/indicdrive-xr.pdf", // place your PDF at public/brochures/indicdrive-xr.pdf
@@ -67,40 +92,6 @@ export const products: Product[] = [
       { name: "Real-time Driver Performance Analytics", icon: "BarChart2" },
       { name: "Dynamic Weather & Monsoon Environments", icon: "CloudRain" },
       { name: "Multiplayer & Competitive Racing Modes", icon: "Trophy" },
-    ],
-  },
-  {
-    slug: "chronos-vr",
-    title: "ChronosVR",
-    description:
-      "Preserving the past, virtually. Experience high-fidelity Virtual Tours of Heritage and Tourism sites.",
-    longDescription:
-      "ChronosVR is dedicated to preserving culture and history through high-fidelity Virtual Tours. Our platform allows users to explore heritage sites and tourism destinations from anywhere in the world, offering an immersive, educational journey through time and space.",
-    image: "/chronosvrfinaleimage.jpg",
-    alt: "User exploring a virtual heritage site",
-    brochurePath: "/brochures/chronos-vr.pdf", // place your PDF at public/brochures/chronos-vr.pdf
-    features: [
-      { name: "High-Fidelity 360° Tours", icon: "Camera" },
-      { name: "Cultural Heritage Preservation", icon: "Landmark" },
-      { name: "Interactive Historical Guides", icon: "Map" },
-      { name: "Global Remote Exploration", icon: "Globe" },
-    ],
-  },
-  {
-    slug: "synclathe",
-    title: "SyncLathe",
-    description:
-      "Industry 5.0 defined. A Digital Twin technology solution for CNC Lathe training synchronized with real-world physics.",
-    longDescription:
-      "SyncLathe implies synchronization between the digital model and real-world physics. It is a cutting-edge Digital Twin Technology application designed for Industry support, specifically for CNC Lathe Machines, enabling safe, risk-free training and operational optimization in an Industry 5.0 environment.",
-    image: "/synclathefinaleimage.jpg",
-    alt: "Digital twin of a CNC machine interface",
-    brochurePath: "/brochures/synclathe.pdf", // place your PDF at public/brochures/synclathe.pdf
-    features: [
-      { name: "Real-time Physics Synchronization", icon: "RefreshCw" },
-      { name: "CNC Lathe Machine Simulation", icon: "Settings" },
-      { name: "Industry 5.0 Training Standards", icon: "Cpu" },
-      { name: "Risk-free Operational Environment", icon: "Shield" },
     ],
   },
 ];
